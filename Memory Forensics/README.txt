@@ -25,5 +25,7 @@ Question 5 — User Activity Reconstruction— 20 points
 Identify the remote-access toolkit recorded in the Administrator's UserAssist artifacts. Provide its executable name, version and recorded execution count.
 
 Question 6 — Service Investigation  — 15 points
-Identify the FTP server service running on the investigated system. Provide its service name, display name and executable path.Submission: Provide answers, screenshots or physical offsets, tool/method, and a short conclusion. Explain whether the artifacts alone establish execution, remote access, or compromise. Do not infer successful compromise solely from filenames.
+Identify the FTP server service running on the investigated system. Provide its service name, display name and executable path.
+
+Submission: Provide answers, screenshots or physical offsets, tool/method, and a short conclusion. Explain whether the artifacts alone establish execution, remote access, or compromise. Do not infer successful compromise solely from filenames.
 Source dataset:challenge questions, scenario and grading developed by Nana Sei Anyemedu for HIVE Consult.
