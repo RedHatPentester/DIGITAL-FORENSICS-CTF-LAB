@@ -1,10 +1,10 @@
-**HIVE DFIR Case: The Public Key Recovery**
+# **HIVE DFIR Case: The Public Key Recovery**
 
 A professional services firm finds that several case files on an analyst’s workstation no longer open, although their filenames have not changed. A ransom note demands $299 in Bitcoin within 48 hours. Examine the workstation image and recover the files.
 
 **Instructions:** Work on exported copies; do not execute malware.
 
-**Questions**
+## **Questions**
 
 1. What does the ransom note claim happened to the files? What warning does it give about modifying them?
 
